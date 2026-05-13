@@ -2,7 +2,7 @@
 
 An intelligent HR Chatbot that answers employee questions using RAG (Retrieval-Augmented Generation) from company HR documents. Built with FastAPI, Streamlit, LangChain, and Ollama — completely local with zero external API dependencies.
 
-## 🎯 Features
+## Features
 
 - **AI-Powered HR Assistant**: Answers questions about leave policies, salary, onboarding, and more
 - **RAG Architecture**: Retrieves relevant information from uploaded HR documents
@@ -12,13 +12,13 @@ An intelligent HR Chatbot that answers employee questions using RAG (Retrieval-A
 - **Chat History**: Persistent conversation history per session
 - **Modern UI**: Clean Streamlit interface with sidebar navigation
 
-## 📋 Prerequisites
+##  Prerequisites
 
 - Python 3.11+
 - PostgreSQL 15+ running locally
 - Ollama installed: https://ollama.com/download
 
-## 🚀 Ollama Setup
+##  Ollama Setup
 
 Pull the required models:
 
@@ -33,7 +33,7 @@ Start Ollama (if not running automatically):
 ollama serve
 ```
 
-## 📦 Project Setup (Windows)
+##  Project Setup (Windows)
 
 ```bash
 cd D:/chatbot
@@ -48,7 +48,7 @@ Edit `.env` file:
 - Set `COMPANY_NAME` to your company name
 - Set `HR_EMAIL` to your HR email address
 
-## 🗄️ PostgreSQL Setup
+##  PostgreSQL Setup
 
 ```sql
 -- In psql:
@@ -56,7 +56,7 @@ CREATE USER hruser WITH PASSWORD 'hrpassword';
 CREATE DATABASE hrbot_db OWNER hruser;
 ```
 
-## 🏃 Running the Application
+##  Running the Application
 
 ### Terminal 1 — Backend
 
@@ -76,17 +76,17 @@ venv\Scripts\activate
 streamlit run frontend/app.py
 ```
 
-## 🌐 Access the Application
+##  Access the Application
 
 Open your browser to: http://localhost:8501
 
-## 📝 First Steps
+##  First Steps
 
 1. **Register as Admin**: Create an account with role "admin"
 2. **Upload HR Documents**: Go to "Upload Docs" and upload your HR policy documents (PDF, DOCX, TXT)
 3. **Start Chatting**: Click "New Chat" and ask ARIA anything about HR policies
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 D:/chatbot/
@@ -128,7 +128,7 @@ D:/chatbot/
 └── README.md               # This file
 ```
 
-## 🔐 Environment Variables
+##  Environment Variables
 
 | Variable | Description | Default |
 |----------|-------------|---------|
@@ -146,7 +146,7 @@ D:/chatbot/
 | `COMPANY_NAME` | Company name | Your Company Name |
 | `HR_EMAIL` | HR contact email | hr@yourcompany.com |
 
-## 🛡️ Security Features
+##  Security Features
 
 - Password hashing with bcrypt
 - JWT-based authentication
@@ -154,7 +154,7 @@ D:/chatbot/
 - CORS protection (localhost only)
 - SQL injection prevention via SQLAlchemy ORM
 
-## 🤖 ARIA's Capabilities
+##  ARIA's Capabilities
 
 ARIA can help employees with:
 - Leave policies (casual, sick, earned, maternity/paternity)
@@ -165,17 +165,17 @@ ARIA can help employees with:
 - Grievance redressal and escalation
 - Exit process, full and final settlement, relieving letters
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Ollama Not Running
 ```
-⚠️ Ollama is not running. Please start Ollama and try again.
+ Ollama is not running. Please start Ollama and try again.
 ```
 **Solution**: Run `ollama serve` in a terminal
 
 ### Backend Not Running
 ```
-⚠️ Backend server not running. Please start the backend first.
+ Backend server not running. Please start the backend first.
 ```
 **Solution**: Start the FastAPI backend with `uvicorn backend.main:app --reload`
 
@@ -185,10 +185,10 @@ ARIA can help employees with:
 ### Port Already in Use
 **Solution**: Change the port in the uvicorn/streamlit command or stop the conflicting process
 
-## 📄 License
+##  License
 
 This project is provided as-is for internal HR use.
 
-## 🤝 Support
+##  Support
 
 For issues or questions, contact your system administrator.
